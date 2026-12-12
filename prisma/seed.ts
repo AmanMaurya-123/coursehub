@@ -473,6 +473,431 @@ const courses: SeedCourse[] = [
     tags: ["Blockchain", "Solidity", "Web3"],
     lessons: [{ title: "Learn Blockchain, Solidity and Web3", youtubeId: "gyMwXuJrbJQ" }],
   },
+  {
+    title: "CSS Grid & Flexbox Mastery",
+    subtitle: "The two layout systems behind every modern page.",
+    description:
+      "Stop guessing at widths and floats. Learn when to reach for flexbox, when grid is the better tool, and how to build complex, responsive layouts with just a few lines of CSS.",
+    level: "Intermediate",
+    category: "web-development",
+    instructor: "Kevin Powell",
+    tags: ["CSS", "Grid", "Flexbox", "Layout"],
+    lessons: [
+      { title: "Flexbox vs Grid – How to Decide", youtubeId: "3elGSZSWTbM" },
+      { title: "Learn CSS Grid the Easy Way", youtubeId: "rg7Fvvl3taU" },
+    ],
+  },
+  {
+    title: "Vue.js Essentials",
+    subtitle: "The progressive framework that stays out of your way.",
+    description:
+      "Reactive data, components, directives and single-file templates. Vue is famously approachable, and this course takes you from the very first app to a structure you can grow with.",
+    level: "Beginner",
+    category: "web-development",
+    instructor: "freeCodeCamp",
+    tags: ["Vue", "JavaScript", "Frontend"],
+    lessons: [{ title: "Vue.js Course for Beginners", youtubeId: "FXpIoQ_rT_c" }],
+  },
+  {
+    title: "Angular Fundamentals",
+    subtitle: "A full framework for large, structured frontends.",
+    description:
+      "Components, templates, dependency injection and TypeScript-first design. Angular gives big teams a shared structure — learn the pieces and how they fit together.",
+    level: "Intermediate",
+    category: "web-development",
+    instructor: "freeCodeCamp · Fireship",
+    tags: ["Angular", "TypeScript", "Frontend"],
+    lessons: [
+      { title: "Angular for Beginners – Full Course", youtubeId: "3qBXWUpoPHo" },
+      { title: "Angular in 100 Seconds", youtubeId: "Ata9cSC2WpM" },
+    ],
+  },
+  {
+    title: "Svelte Fundamentals",
+    subtitle: "Compile-time reactivity with almost no boilerplate.",
+    description:
+      "Svelte moves the hard work to build time, giving you smaller bundles and simpler components. Cover the syntax, reactivity and component model that make it so pleasant to write.",
+    level: "Intermediate",
+    category: "web-development",
+    instructor: "freeCodeCamp",
+    tags: ["Svelte", "JavaScript", "Frontend"],
+    lessons: [
+      { title: "Learn Svelte – Full Course for Beginners", youtubeId: "UGBJHYpHPvA" },
+      { title: "Svelte Tutorial – Is It Better Than React?", youtubeId: "vhGiGqZ78Rs" },
+      { title: "Learn the Svelte JavaScript Framework", youtubeId: "ujbE0mzX-CU" },
+    ],
+  },
+  {
+    title: "React Hooks Deep Dive",
+    subtitle: "State and side effects, the modern React way.",
+    description:
+      "useState, useEffect, useMemo, useReducer and the rules behind them. Go past copying examples and build a real mental model of how hooks work and when to use each one.",
+    level: "Intermediate",
+    category: "react",
+    instructor: "Fireship · PedroTech",
+    tags: ["React", "Hooks", "State"],
+    lessons: [
+      { title: "10 React Hooks Explained", youtubeId: "TNhaISOUy6Q" },
+      { title: "React Hooks Course – All Hooks Explained", youtubeId: "LlvBzyy-558" },
+    ],
+  },
+  {
+    title: "Redux Toolkit",
+    subtitle: "Predictable state for applications that keep growing.",
+    description:
+      "Slices, actions, reducers and the store. Redux Toolkit removes the old boilerplate and gives large React apps a single, debuggable source of truth.",
+    level: "Intermediate",
+    category: "react",
+    instructor: "freeCodeCamp · Mark Erikson",
+    tags: ["Redux", "State Management", "React"],
+    lessons: [
+      { title: "Redux Toolkit Tutorial", youtubeId: "bbkBuqC1rU4" },
+      { title: "Let's Learn Modern Redux", youtubeId: "9zySeP5vH9c" },
+    ],
+  },
+  {
+    title: "React Router & Data Fetching",
+    subtitle: "Multi-page apps and server data without the mess.",
+    description:
+      "Client-side routing, nested layouts, loaders and caching. Learn how React apps move between screens and fetch data without making the user wait.",
+    level: "Intermediate",
+    category: "react",
+    instructor: "Web Dev Simplified · Fireship",
+    tags: ["React Router", "React Query", "Data Fetching"],
+    lessons: [
+      { title: "Learn React Router v6 in 45 Minutes", youtubeId: "Ul3y1LXxzdU" },
+      { title: "React Query in 100 Seconds", youtubeId: "novnyCaa7To" },
+    ],
+  },
+  {
+    title: "Ruby Programming",
+    subtitle: "A language designed to make programmers happy.",
+    description:
+      "Objects, blocks, collections and idiomatic Ruby. A complete introduction to the language behind Rails, home of some of the friendliest syntax in programming.",
+    level: "Beginner",
+    category: "programming",
+    instructor: "freeCodeCamp",
+    tags: ["Ruby", "OOP"],
+    lessons: [{ title: "Ruby Programming Language – Full Course", youtubeId: "t_ispmWmdjY" }],
+  },
+  {
+    title: "FastAPI",
+    subtitle: "Modern, fast Python APIs with automatic docs.",
+    description:
+      "Typed request models, dependency injection and async endpoints. FastAPI gives you validation and interactive documentation for free — perfect for Python backends.",
+    level: "Intermediate",
+    category: "backend",
+    instructor: "freeCodeCamp · Sarthaksavvy",
+    tags: ["FastAPI", "Python", "APIs"],
+    lessons: [
+      { title: "Python API Development – Comprehensive Course", youtubeId: "0sOvCWFmrtA" },
+      { title: "FastAPI – Full Course", youtubeId: "7t2alSnE2-I" },
+    ],
+  },
+  {
+    title: "Spring Boot",
+    subtitle: "Production Java services without the XML.",
+    description:
+      "REST controllers, dependency injection, JPA and configuration. Spring Boot is the default choice for Java backends — learn how to stand up a real service quickly.",
+    level: "Intermediate",
+    category: "backend",
+    instructor: "Amigoscode",
+    tags: ["Java", "Spring Boot", "REST"],
+    lessons: [{ title: "Spring Boot Tutorial – Full Course", youtubeId: "9SGDpanrc8U" }],
+  },
+  {
+    title: "PostgreSQL",
+    subtitle: "The database that scales from side project to unicorn.",
+    description:
+      "Schemas, indexes, joins and transactions. PostgreSQL is powerful, standards-compliant and free — this course takes you from first table to confident queries.",
+    level: "Beginner",
+    category: "backend",
+    instructor: "freeCodeCamp",
+    tags: ["PostgreSQL", "SQL", "Databases"],
+    lessons: [
+      { title: "Learn PostgreSQL – Full Course for Beginners", youtubeId: "qw--VYLpxG4" },
+      { title: "PostgreSQL Tutorial for Beginners", youtubeId: "SpfIwlAYaKk" },
+    ],
+  },
+  {
+    title: "MongoDB",
+    subtitle: "Flexible documents for apps that change shape.",
+    description:
+      "Collections, documents, queries and aggregation. Learn when a document database beats a relational one, and how to model data that evolves.",
+    level: "Beginner",
+    category: "backend",
+    instructor: "Web Dev Simplified · Net Ninja",
+    tags: ["MongoDB", "NoSQL", "Databases"],
+    lessons: [
+      { title: "MongoDB Crash Course", youtubeId: "ofme2o29ngU" },
+      { title: "Complete MongoDB Tutorial – What Is MongoDB?", youtubeId: "ExcRbA7fy_A" },
+    ],
+  },
+  {
+    title: "Prisma ORM",
+    subtitle: "A type-safe database client for TypeScript.",
+    description:
+      "Schemas, migrations and typed queries. Prisma gives Node and TypeScript projects autocomplete for the database and catches mistakes before they reach production.",
+    level: "Intermediate",
+    category: "backend",
+    instructor: "Web Dev Simplified",
+    tags: ["Prisma", "ORM", "TypeScript"],
+    lessons: [{ title: "Learn Prisma in 60 Minutes", youtubeId: "RebA5J-rlwg" }],
+  },
+  {
+    title: "Terraform",
+    subtitle: "Describe your infrastructure, version it like code.",
+    description:
+      "Providers, resources, state and modules. Terraform lets you create cloud infrastructure repeatably instead of clicking through a console and hoping you remember what you did.",
+    level: "Intermediate",
+    category: "devops",
+    instructor: "freeCodeCamp · DevOps Directive",
+    tags: ["Terraform", "IaC", "Cloud"],
+    lessons: [
+      { title: "Terraform Course – Automate Your AWS Infrastructure", youtubeId: "SLB_c_ayRMo" },
+      { title: "Complete Terraform Course – Beginner to Pro", youtubeId: "7xngnjfIlK4" },
+    ],
+  },
+  {
+    title: "GitHub Actions CI/CD",
+    subtitle: "Test and deploy automatically on every push.",
+    description:
+      "Workflows, jobs, runners and secrets. Turn a manual release checklist into a pipeline that builds, tests and ships your code every time you merge.",
+    level: "Intermediate",
+    category: "devops",
+    instructor: "TechWorld with Nana",
+    tags: ["GitHub Actions", "CI/CD", "Automation"],
+    lessons: [{ title: "GitHub Actions Tutorial – CI/CD with Docker", youtubeId: "R8_veQiYBjI" }],
+  },
+  {
+    title: "Nginx",
+    subtitle: "The quiet workhorse in front of most websites.",
+    description:
+      "Reverse proxies, static files, TLS and load balancing. Nginx sits in front of countless production apps — understand what it does and how to configure it.",
+    level: "Intermediate",
+    category: "devops",
+    instructor: "Fireship",
+    tags: ["Nginx", "Web Servers", "DevOps"],
+    lessons: [{ title: "NGINX Explained in 100 Seconds", youtubeId: "JKxlsvZXG7c" }],
+  },
+  {
+    title: "Ansible",
+    subtitle: "Configuration management without agents.",
+    description:
+      "Inventories, playbooks, roles and idempotency. Ansible automates server setup over plain SSH, so the same playbook configures one machine or a hundred.",
+    level: "Intermediate",
+    category: "devops",
+    instructor: "Rahul Wagh · Simplilearn",
+    tags: ["Ansible", "Automation", "Linux"],
+    lessons: [
+      { title: "Ansible Full Course – Zero to Hero", youtubeId: "GROqwFFLl3s" },
+      { title: "Ansible Full Course 2026", youtubeId: "GAv9I7atBG8" },
+    ],
+  },
+  {
+    title: "Azure Fundamentals",
+    subtitle: "Cloud concepts and core services on Microsoft Azure.",
+    description:
+      "Compute, storage, networking and identity. A structured tour of Azure that also maps to the AZ-900 certification objectives — useful even if you never take the exam.",
+    level: "Beginner",
+    category: "devops",
+    instructor: "freeCodeCamp",
+    tags: ["Azure", "Cloud", "AZ-900"],
+    lessons: [{ title: "Microsoft Azure Fundamentals (AZ-900) – Full Course", youtubeId: "NKEFWyqJ5XA" }],
+  },
+  {
+    title: "Statistics for Data Science",
+    subtitle: "The maths that makes data trustworthy.",
+    description:
+      "Distributions, sampling, hypothesis testing and regression. Before machine learning comes statistics — this course gives you the foundation to interpret results honestly.",
+    level: "Beginner",
+    category: "data-ai",
+    instructor: "freeCodeCamp",
+    tags: ["Statistics", "Data Science", "Probability"],
+    lessons: [{ title: "Statistics – A Full University Course", youtubeId: "xxpc-HPKN28" }],
+  },
+  {
+    title: "NumPy",
+    subtitle: "Fast numerical computing in Python.",
+    description:
+      "Arrays, broadcasting, indexing and vectorised operations. NumPy is the layer under pandas, scikit-learn and PyTorch — learning it makes everything else faster.",
+    level: "Beginner",
+    category: "data-ai",
+    instructor: "Derek Banas",
+    tags: ["NumPy", "Python", "Data"],
+    lessons: [{ title: "NumPy Full Course", youtubeId: "8Y0qQEh7dJg" }],
+  },
+  {
+    title: "PyTorch",
+    subtitle: "Build and train neural networks in Python.",
+    description:
+      "Tensors, autograd, training loops and model evaluation. PyTorch is the toolkit behind much of modern AI research and production — learn it by building real models.",
+    level: "Advanced",
+    category: "data-ai",
+    instructor: "freeCodeCamp",
+    tags: ["PyTorch", "Deep Learning", "Python"],
+    lessons: [{ title: "PyTorch for Deep Learning & Machine Learning", youtubeId: "V_xro1bcAuA" }],
+  },
+  {
+    title: "TensorFlow",
+    subtitle: "Google's framework for production machine learning.",
+    description:
+      "Keras models, layers, training and deployment. A hands-on path through TensorFlow 2 for anyone who wants to build neural networks that run beyond a notebook.",
+    level: "Advanced",
+    category: "data-ai",
+    instructor: "freeCodeCamp",
+    tags: ["TensorFlow", "Keras", "Deep Learning"],
+    lessons: [{ title: "TensorFlow 2.0 Complete Course", youtubeId: "tPYj3fFJGjk" }],
+  },
+  {
+    title: "Natural Language Processing",
+    subtitle: "Teaching machines to read, classify and generate text.",
+    description:
+      "Tokenisation, embeddings and sequence models with TensorFlow. Understand how text becomes numbers and how modern systems learn meaning from language.",
+    level: "Advanced",
+    category: "data-ai",
+    instructor: "freeCodeCamp",
+    tags: ["NLP", "TensorFlow", "AI"],
+    lessons: [{ title: "Natural Language Processing with TensorFlow 2", youtubeId: "B2q5cRJvqI8" }],
+  },
+  {
+    title: "Prompt Engineering",
+    subtitle: "Getting reliable results out of large language models.",
+    description:
+      "Clear instructions, structured context and iterative refinement. Learn the practical techniques that turn a vague prompt into useful, repeatable output from ChatGPT and similar models.",
+    level: "Beginner",
+    category: "data-ai",
+    instructor: "freeCodeCamp",
+    tags: ["Prompt Engineering", "LLMs", "AI"],
+    lessons: [{ title: "Prompt Engineering Tutorial – Master ChatGPT and LLMs", youtubeId: "_ZvnD73m40o" }],
+  },
+  {
+    title: "Power BI",
+    subtitle: "Turn spreadsheets into dashboards people trust.",
+    description:
+      "Data models, relationships, DAX basics and interactive reports. Power BI is how many businesses actually consume their data — learn to build dashboards that answer real questions.",
+    level: "Beginner",
+    category: "data-ai",
+    instructor: "Avi Singh – PowerBIPro",
+    tags: ["Power BI", "Dashboards", "Data"],
+    lessons: [{ title: "Power BI Tutorial – Beginner to Pro", youtubeId: "AGrl-H87pRU" }],
+  },
+  {
+    title: "SwiftUI",
+    subtitle: "Declarative interfaces for iPhone, iPad and Mac.",
+    description:
+      "Views, state, navigation and previews. SwiftUI is Apple's modern UI framework — build real screens and see them update live as you type.",
+    level: "Beginner",
+    category: "mobile",
+    instructor: "CodeWithChris · freeCodeCamp",
+    tags: ["SwiftUI", "iOS", "Apple"],
+    lessons: [
+      { title: "SwiftUI Tutorial for Beginners", youtubeId: "F2ojC6TNwws" },
+      { title: "SwiftUI Course for Beginners – Build an iOS App", youtubeId: "-VC3hIEL7eQ" },
+    ],
+  },
+  {
+    title: "iOS Development with Swift",
+    subtitle: "From Xcode to your first app on a real phone.",
+    description:
+      "Swift syntax, Xcode projects, interface builder and app lifecycle. A friendly starting point for anyone who wants to ship something to the App Store.",
+    level: "Beginner",
+    category: "mobile",
+    instructor: "CodeWithChris",
+    tags: ["Swift", "iOS", "Xcode"],
+    lessons: [{ title: "iOS Tutorial – Make Your First App", youtubeId: "09TeUXjzpKs" }],
+  },
+  {
+    title: "Graphic Design Fundamentals",
+    subtitle: "The visual rules behind work that looks intentional.",
+    description:
+      "Balance, contrast, alignment, hierarchy and colour. Learn the principles professional designers use so your layouts stop looking accidental.",
+    level: "Beginner",
+    category: "design",
+    instructor: "LearnFree",
+    tags: ["Design", "Layout", "Typography"],
+    lessons: [{ title: "Beginning Graphic Design: Fundamentals", youtubeId: "YqQx75OPRa0" }],
+  },
+  {
+    title: "Adobe Photoshop",
+    subtitle: "Photo editing and compositing from first principles.",
+    description:
+      "Layers, masks, selections, retouching and export. A long-form tour of Photoshop for beginners who want to edit photos and build polished composite images.",
+    level: "Beginner",
+    category: "design",
+    instructor: "Learn Skills Daily · Supercreator",
+    tags: ["Photoshop", "Photo Editing", "Design"],
+    lessons: [
+      { title: "Photoshop Full Course Tutorial", youtubeId: "ZbvLJ5XtPpA" },
+      { title: "Photoshop 2026 Full Course – Beginner to Advanced", youtubeId: "wj0EdUa1MmE" },
+    ],
+  },
+  {
+    title: "Operating Systems",
+    subtitle: "What the OS actually does while your code runs.",
+    description:
+      "Processes, memory, scheduling and file systems. A crash course in the layer between your program and the hardware — essential context for performance and debugging.",
+    level: "Beginner",
+    category: "cs",
+    instructor: "CrashCourse",
+    tags: ["Operating Systems", "Computer Science"],
+    lessons: [{ title: "Operating Systems: Crash Course Computer Science", youtubeId: "26QPDBe-NB8" }],
+  },
+  {
+    title: "Computer Networking",
+    subtitle: "How data actually gets from one machine to another.",
+    description:
+      "IP, TCP/UDP, DNS, HTTP, routing and subnetting. A full networking course that explains the stack behind every request your app makes.",
+    level: "Beginner",
+    category: "cs",
+    instructor: "freeCodeCamp",
+    tags: ["Networking", "TCP/IP", "DNS"],
+    lessons: [{ title: "Computer Networking Course – Network Engineering", youtubeId: "qiQR5rTSshw" }],
+  },
+  {
+    title: "System Design",
+    subtitle: "Architecting software that survives real traffic.",
+    description:
+      "Caching, load balancing, queues, databases and trade-offs. Learn to reason about scale and structure before an interviewer — or an outage — forces you to.",
+    level: "Advanced",
+    category: "cs",
+    instructor: "freeCodeCamp",
+    tags: ["System Design", "Architecture", "Scalability"],
+    lessons: [{ title: "System Design Concepts Course and Interview Prep", youtubeId: "F2FmTdLtb_4" }],
+  },
+  {
+    title: "Cybersecurity",
+    subtitle: "Think like an attacker, defend like an engineer.",
+    description:
+      "Threat models, common attacks and defensive habits. A practical overview of what security actually means for applications, accounts and networks.",
+    level: "Beginner",
+    category: "cs",
+    instructor: "Simplilearn",
+    tags: ["Security", "Cyber Security", "Threats"],
+    lessons: [{ title: "What Is Cyber Security and How Does It Work?", youtubeId: "inWWhr5tnEA" }],
+  },
+  {
+    title: "Advanced Git",
+    subtitle: "The commands that separate Git users from Git wranglers.",
+    description:
+      "Rebasing, bisecting, reflog, stashing and recovery. Move past add-commit-push and learn the tools that get you out of trouble and keep history clean.",
+    level: "Intermediate",
+    category: "tools",
+    instructor: "freeCodeCamp",
+    tags: ["Git", "Version Control", "Workflow"],
+    lessons: [{ title: "Git for Professionals – Mastering Version Control", youtubeId: "Uszj_k0DGsg" }],
+  },
+  {
+    title: "Command Line & Bash Scripting",
+    subtitle: "Automate the boring parts of your day.",
+    description:
+      "Navigation, pipes, permissions, environment variables and shell scripts. The terminal is faster than clicking once you know the handful of commands that matter.",
+    level: "Beginner",
+    category: "tools",
+    instructor: "Traversy Media",
+    tags: ["Bash", "Terminal", "Automation"],
+    lessons: [{ title: "Command Line Crash Course for Beginners", youtubeId: "uwAqEzhyjtw" }],
+  },
 ];
 
 function slugify(value: string) {

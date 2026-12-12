@@ -47,7 +47,7 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Pris
 # 1. install dependencies
 npm install
 
-# 2. create the SQLite database and seed 32 courses / 70 lessons
+# 2. create the SQLite database and seed 67 courses / 119 lessons
 npm run setup
 
 # 3. start the dev server
@@ -96,7 +96,7 @@ the stored password — use the Settings page for that.
 ```
 prisma/
   schema.prisma          Database models: AdminUser, User, Category, Course, Lesson, LessonProgress
-  seed.ts                Demo categories + 32 courses with real YouTube lessons
+  seed.ts                Demo categories + 67 courses with real YouTube lessons
 src/
   app/
     (site)/              Public website (header + footer layout)
