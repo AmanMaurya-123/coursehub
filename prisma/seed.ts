@@ -27,6 +27,17 @@ const categories = [
   { name: "Design & UI/UX", slug: "design", emoji: "🎨", description: "Interfaces people actually enjoy using." },
   { name: "Computer Science", slug: "cs", emoji: "🧠", description: "Algorithms, data structures and how computers think." },
   { name: "Tools & Workflow", slug: "tools", emoji: "🛠️", description: "Git, GitHub and the daily developer toolkit." },
+  { name: "Business & Entrepreneurship", slug: "business", emoji: "💼", description: "Starting, running and growing something of your own." },
+  { name: "Marketing & Sales", slug: "marketing", emoji: "📣", description: "Reach people, tell them a story and earn their attention." },
+  { name: "Finance & Investing", slug: "finance", emoji: "💰", description: "Money, markets and making informed financial decisions." },
+  { name: "Personal Development", slug: "personal-development", emoji: "🌱", description: "Habits, focus and the skills of knowing yourself." },
+  { name: "Communication & Writing", slug: "communication", emoji: "🗣️", description: "Speak clearly, write well and negotiate with confidence." },
+  { name: "Photography & Video", slug: "photography", emoji: "📷", description: "Capture, light and edit images that tell a story." },
+  { name: "Music & Audio", slug: "music", emoji: "🎵", description: "Theory, instruments and the craft of making sound." },
+  { name: "Languages", slug: "languages", emoji: "🌍", description: "Practical language skills for travel, work and life." },
+  { name: "Health & Fitness", slug: "health", emoji: "💪", description: "Movement, nutrition and taking care of your body." },
+  { name: "Cooking & Lifestyle", slug: "lifestyle", emoji: "🍳", description: "Everyday skills for the kitchen and beyond." },
+  { name: "Career & Productivity", slug: "career", emoji: "🚀", description: "Work smarter, communicate value and land the role." },
 ];
 
 const courses: SeedCourse[] = [
@@ -897,6 +908,496 @@ const courses: SeedCourse[] = [
     instructor: "Traversy Media",
     tags: ["Bash", "Terminal", "Automation"],
     lessons: [{ title: "Command Line Crash Course for Beginners", youtubeId: "uwAqEzhyjtw" }],
+  },
+  {
+    title: "Entrepreneurship Fundamentals",
+    subtitle: "Turn an idea into something people actually want.",
+    description:
+      "What entrepreneurship really involves: finding a problem, validating demand and building something sustainable. A grounded course for first-time founders and curious employees alike.",
+    level: "Beginner",
+    category: "business",
+    instructor: "freeCodeCamp · Simplilearn",
+    tags: ["Entrepreneurship", "Startups", "Business"],
+    lessons: [
+      { title: "The Foundations of Entrepreneurship – Full Course", youtubeId: "UEngvxZ11sw" },
+      { title: "Introduction to Entrepreneurship", youtubeId: "x5hf-1Nj-ck" },
+    ],
+  },
+  {
+    title: "How to Start a Business",
+    subtitle: "From first idea to a revenue-ready business.",
+    description:
+      "Practical steps for launching: choosing a model, pricing, finding customers and avoiding the classic first-year mistakes. Built from decades of small-business experience.",
+    level: "Beginner",
+    category: "business",
+    instructor: "Entrepreneurs Circle · CEO Entrepreneur",
+    tags: ["Small Business", "Founding", "Strategy"],
+    lessons: [
+      { title: "How to Start a Business – Full Course", youtubeId: "IG3b6RrnkzI" },
+      { title: "33 Years of Business Experience – Full Course", youtubeId: "xQuKdFNK7tk" },
+    ],
+  },
+  {
+    title: "Business Strategy",
+    subtitle: "Make choices that compound instead of guessing.",
+    description:
+      "Competitive advantage, positioning, growth and the frameworks consultants actually use. Learn to think in trade-offs and turn a vague plan into a coherent strategy.",
+    level: "Intermediate",
+    category: "business",
+    instructor: "Marketing91 · SFU Beedie",
+    tags: ["Strategy", "Competition", "Growth"],
+    lessons: [
+      { title: "Full Business Strategy Course", youtubeId: "zyRkXq_VHww" },
+      { title: "MBA Mini Class on Business Strategy", youtubeId: "Zz7vZXV-ASM" },
+    ],
+  },
+  {
+    title: "Project Management",
+    subtitle: "Deliver work on time without the chaos.",
+    description:
+      "Planning, scope, stakeholders and agile delivery. A complete introduction to running projects that finish — and keeping everyone aligned while they do.",
+    level: "Beginner",
+    category: "business",
+    instructor: "David McLachlan · Simplilearn",
+    tags: ["Project Management", "Agile", "Planning"],
+    lessons: [
+      { title: "Complete Google Project Management Certificate in 2 Hours", youtubeId: "SJcHiiNpUds" },
+      { title: "Project Management Full Course", youtubeId: "uWPIsaYpY7U" },
+    ],
+  },
+  {
+    title: "Digital Marketing Fundamentals",
+    subtitle: "Reach the right people in a crowded feed.",
+    description:
+      "Channels, funnels, content and paid ads. Learn how modern digital marketing fits together before specialising in SEO, social or email.",
+    level: "Beginner",
+    category: "marketing",
+    instructor: "Piyush Sachdeva · WsCube Tech",
+    tags: ["Digital Marketing", "Funnels", "Advertising"],
+    lessons: [
+      { title: "Digital Marketing Full Course", youtubeId: "n8O1n1bjzdc" },
+      { title: "Digital Marketing with AI – Full Course", youtubeId: "kunkYTKFNtI" },
+    ],
+  },
+  {
+    title: "SEO",
+    subtitle: "Earn search traffic instead of renting it.",
+    description:
+      "Keywords, on-page structure, links and technical foundations. A practical course from the people who build SEO tools, focused on ranking pages that deserve to rank.",
+    level: "Intermediate",
+    category: "marketing",
+    instructor: "Ahrefs · Surfer Academy",
+    tags: ["SEO", "Search", "Content"],
+    lessons: [
+      { title: "Complete SEO Course for Beginners", youtubeId: "xsVTqzratPs" },
+      { title: "The Complete SEO & AI SEO Course", youtubeId: "7DRO4rEIHDk" },
+    ],
+  },
+  {
+    title: "Social Media Marketing",
+    subtitle: "Build an audience without burning out.",
+    description:
+      "Platform strategy, content calendars, community and measurement. Learn to run social channels with a repeatable system instead of posting and hoping.",
+    level: "Beginner",
+    category: "marketing",
+    instructor: "Simplilearn · Adam Walsh",
+    tags: ["Social Media", "Content", "Branding"],
+    lessons: [
+      { title: "Social Media Marketing Full Course", youtubeId: "P4deG9Cn1MM" },
+      { title: "Free Social Media Management Course", youtubeId: "sdi8ayGfzHo" },
+    ],
+  },
+  {
+    title: "Copywriting",
+    subtitle: "Words that move people to act.",
+    description:
+      "Headlines, offers, emails and landing pages. Learn the research and structure behind copy that converts — and how to edit until it sounds effortless.",
+    level: "Beginner",
+    category: "marketing",
+    instructor: "Mike Nardi · Lets Uncover",
+    tags: ["Copywriting", "Content", "Conversion"],
+    lessons: [
+      { title: "Practical Copywriting Course for Beginners", youtubeId: "Pum2gV7N_9A" },
+      { title: "Copywriting Full Tutorial", youtubeId: "0pb4evBBBDg" },
+    ],
+  },
+  {
+    title: "Personal Finance",
+    subtitle: "Take control of your money, one habit at a time.",
+    description:
+      "Budgets, debt, saving and the mindset behind financial decisions. Two concise courses that cover what school never taught you about money.",
+    level: "Beginner",
+    category: "finance",
+    instructor: "Nischa · Tina Huang",
+    tags: ["Personal Finance", "Budgeting", "Saving"],
+    lessons: [
+      { title: "Master Financial Literacy in 54 Minutes", youtubeId: "vJabNEwZIuc" },
+      { title: "Financial Literacy in 63 Minutes", youtubeId: "ouvbeb2wSGA" },
+    ],
+  },
+  {
+    title: "Investing for Beginners",
+    subtitle: "Put your money to work without gambling it.",
+    description:
+      "Risk, diversification, index funds and long-term thinking. A beginner-friendly path through investing that prioritises understanding over hype.",
+    level: "Beginner",
+    category: "finance",
+    instructor: "Felix Prehn · Nishkarsh Sharma",
+    tags: ["Investing", "Index Funds", "Risk"],
+    lessons: [
+      { title: "25 Years of Investing Advice – Beginners Guide", youtubeId: "ECD31IpNUTw" },
+      { title: "How to Invest for Beginners", youtubeId: "XS9WdOlz4aY" },
+    ],
+  },
+  {
+    title: "Stock Market Basics",
+    subtitle: "Understand markets before you put money in.",
+    description:
+      "How exchanges work, what moves prices and why most short-term trading loses. Build a foundation in market mechanics and sensible analysis.",
+    level: "Beginner",
+    category: "finance",
+    instructor: "Umar Punjabi · Trade with Purab",
+    tags: ["Stock Market", "Trading", "Analysis"],
+    lessons: [
+      { title: "Learn Trading from Zero in 90 Minutes", youtubeId: "8liEuoJA_gc" },
+      { title: "Stock Market for Beginners", youtubeId: "Mw7zI-jy0Do" },
+    ],
+  },
+  {
+    title: "Accounting Basics",
+    subtitle: "Read the numbers behind every business.",
+    description:
+      "Debits, credits, financial statements and the accounting equation. Learn to read a balance sheet and understand where profit actually comes from.",
+    level: "Beginner",
+    category: "finance",
+    instructor: "Accounting Stuff · Accounting Guy",
+    tags: ["Accounting", "Financial Statements", "Business"],
+    lessons: [
+      { title: "Learn Accounting in Under 5 Hours", youtubeId: "gPBhGkBN30s" },
+      { title: "Accounting Full Course for Beginners", youtubeId: "vO09q2V8TGQ" },
+    ],
+  },
+  {
+    title: "Habit Building",
+    subtitle: "Small changes that actually stick.",
+    description:
+      "Cues, routines, environment and identity. A practical look at Atomic Habits and the behavioural science behind lasting change.",
+    level: "Beginner",
+    category: "personal-development",
+    instructor: "Escaping Ordinary · Mind Booked",
+    tags: ["Habits", "Behaviour", "Self-Improvement"],
+    lessons: [
+      { title: "Atomic Habits Summary – How to Get 1% Better", youtubeId: "PZ7lDrwYdZc" },
+      { title: "Atomic Habits – Chapter by Chapter", youtubeId: "4r6Vdjx9RqA" },
+    ],
+  },
+  {
+    title: "Time Management",
+    subtitle: "Spend your hours on purpose.",
+    description:
+      "Priorities, planning and the psychology of procrastination. Learn frameworks for deciding what matters and protecting time for it.",
+    level: "Beginner",
+    category: "personal-development",
+    instructor: "Brian Tracy · Your Life Your Project",
+    tags: ["Time Management", "Focus", "Planning"],
+    lessons: [
+      { title: "The Psychology of Time Management", youtubeId: "jDLdwoFFRh0" },
+      { title: "Free Time Management Course", youtubeId: "Yq3vog9H7uc" },
+    ],
+  },
+  {
+    title: "Emotional Intelligence",
+    subtitle: "Understand yourself and read the room.",
+    description:
+      "Self-awareness, empathy, regulation and social skills. Improve the human side of work and relationships with practical emotional intelligence habits.",
+    level: "Beginner",
+    category: "personal-development",
+    instructor: "Alexander Lyon · Tales Augusto",
+    tags: ["Emotional Intelligence", "Empathy", "Relationships"],
+    lessons: [
+      { title: "Emotional Intelligence Full Course", youtubeId: "tCLzSAaqsfU" },
+      { title: "Boost Your EQ – Full Course", youtubeId: "2C5cFEB_QLY" },
+    ],
+  },
+  {
+    title: "Mindfulness & Meditation",
+    subtitle: "Train attention and calm the noise.",
+    description:
+      "Guided practices and the ideas behind mindfulness. Short sessions you can actually keep up, plus a longer meditation for being present.",
+    level: "Beginner",
+    category: "personal-development",
+    instructor: "Therapy in a Nutshell · The Mindful Movement",
+    tags: ["Mindfulness", "Meditation", "Wellbeing"],
+    lessons: [
+      { title: "Mindfulness for Anxiety – Beginner's Guide", youtubeId: "GjkwrVi_Lj0" },
+      { title: "20 Minute Mindfulness Meditation", youtubeId: "-2zdUXve6fQ" },
+    ],
+  },
+  {
+    title: "Public Speaking",
+    subtitle: "Say it clearly, even when it matters.",
+    description:
+      "Structure, delivery, nerves and presence. Learn how to prepare a talk and hold attention without memorising a script.",
+    level: "Beginner",
+    category: "communication",
+    instructor: "David JP Phillips · TED",
+    tags: ["Public Speaking", "Presentation", "Confidence"],
+    lessons: [
+      { title: "Public Speaking for Beginners – Full Course", youtubeId: "MXKkXXYUxBc" },
+      { title: "How to Speak So That People Want to Listen", youtubeId: "eIho2S0ZahI" },
+    ],
+  },
+  {
+    title: "Effective Communication",
+    subtitle: "Be understood the first time.",
+    description:
+      "Listening, framing, storytelling and difficult conversations. Practical techniques for communicating clearly at work and in life.",
+    level: "Intermediate",
+    category: "communication",
+    instructor: "Stanford GSB · Vinh Giang",
+    tags: ["Communication", "Listening", "Conversation"],
+    lessons: [
+      { title: "Think Fast, Talk Smart – Communication Techniques", youtubeId: "HAnw168huqA" },
+      { title: "Communication Skills – 13 Years in 53 Minutes", youtubeId: "g0kzHjmvuYQ" },
+    ],
+  },
+  {
+    title: "Business Writing",
+    subtitle: "Write so people can act on it.",
+    description:
+      "Clear sentences, strong structure and professional tone. Improve emails, reports and proposals by learning how effective writers edit.",
+    level: "Intermediate",
+    category: "communication",
+    instructor: "UChicago · CrashCourse",
+    tags: ["Writing", "Business", "Editing"],
+    lessons: [
+      { title: "The Craft of Writing Effectively", youtubeId: "vtIzMaLkCaM" },
+      { title: "The Secret to Business Writing", youtubeId: "8E-oqahDnb8" },
+    ],
+  },
+  {
+    title: "Negotiation Skills",
+    subtitle: "Create value instead of splitting the difference.",
+    description:
+      "Preparation, interests, anchors and tactics. Learn to negotiate confidently in salary talks, sales and everyday disagreements.",
+    level: "Intermediate",
+    category: "communication",
+    instructor: "Stanford GSB · Paul Robinson",
+    tags: ["Negotiation", "Persuasion", "Deals"],
+    lessons: [
+      { title: "Conducting Effective Negotiations", youtubeId: "rCmvMDrCWjs" },
+      { title: "Negotiate Like a Pro – Complete Course", youtubeId: "bdOILp745eQ" },
+    ],
+  },
+  {
+    title: "Photography Fundamentals",
+    subtitle: "Stop shooting on auto.",
+    description:
+      "Exposure, composition, light and lenses. A complete beginner path from camera settings to photos you are proud to share.",
+    level: "Beginner",
+    category: "photography",
+    instructor: "Chris Bray · Parker Photographic",
+    tags: ["Photography", "Camera", "Composition"],
+    lessons: [
+      { title: "Learn Photography – Full Course", youtubeId: "LxO-6rlihSg" },
+      { title: "Photography Course for Beginners", youtubeId: "yhAmMUi2NmM" },
+    ],
+  },
+  {
+    title: "Portrait Photography",
+    subtitle: "Make people look their best in any light.",
+    description:
+      "Posing, lenses, lighting and connection. Learn the craft of portraits from photographers who shoot them for a living.",
+    level: "Intermediate",
+    category: "photography",
+    instructor: "PRO EDU · Jamie Windsor",
+    tags: ["Portraits", "Lighting", "Photography"],
+    lessons: [
+      { title: "Dramatic Portraiture & Lighting Class", youtubeId: "mi8XiGKGU3s" },
+      { title: "Game-Changing Portrait Tips", youtubeId: "pqJQnzHL2rM" },
+    ],
+  },
+  {
+    title: "Video Editing",
+    subtitle: "Turn raw footage into something watchable.",
+    description:
+      "Cuts, pacing, audio and colour in DaVinci Resolve. A practical editing course for creators who want clean videos without a film degree.",
+    level: "Beginner",
+    category: "photography",
+    instructor: "Casey Faris · Marcus Jones",
+    tags: ["Video Editing", "DaVinci Resolve", "YouTube"],
+    lessons: [
+      { title: "Introduction to DaVinci Resolve – Full Course", youtubeId: "MCDVcQIA3UM" },
+      { title: "Full Video Editing Course for YouTube", youtubeId: "sNjyOSADDxE" },
+    ],
+  },
+  {
+    title: "Music Theory",
+    subtitle: "Understand why music sounds the way it does.",
+    description:
+      "Notes, scales, chords, keys and rhythm. A complete theory course that connects the dots between what you hear and what you play.",
+    level: "Beginner",
+    category: "music",
+    instructor: "Woochia · Alex Rome",
+    tags: ["Music Theory", "Chords", "Scales"],
+    lessons: [
+      { title: "Music Theory – Complete Course", youtubeId: "_VvKeiwddPI" },
+      { title: "The Ultimate Music Theory Crash Course", youtubeId: "vjIv4Gbmnj8" },
+    ],
+  },
+  {
+    title: "Guitar for Beginners",
+    subtitle: "From first chord to playing songs.",
+    description:
+      "Tuning, posture, chords and strumming. A structured start that gets you playing real music instead of endless exercises.",
+    level: "Beginner",
+    category: "music",
+    instructor: "Andy Guitar · Expert Guitar Classes",
+    tags: ["Guitar", "Chords", "Beginner"],
+    lessons: [
+      { title: "Guitar Lesson 1 – Absolute Beginner", youtubeId: "BBz-Jyr23M4" },
+      { title: "Complete Basic Guitar Course", youtubeId: "XDOmDRDJjxg" },
+    ],
+  },
+  {
+    title: "Piano for Beginners",
+    subtitle: "Learn the keys with a plan that sticks.",
+    description:
+      "Notes, hand position, chords and simple songs. A guided beginner course that builds technique without overwhelming you.",
+    level: "Beginner",
+    category: "music",
+    instructor: "werdemusiker · Become a Piano Superhuman",
+    tags: ["Piano", "Keyboard", "Beginner"],
+    lessons: [
+      { title: "Free 21-Day Piano Course", youtubeId: "AVVEBMte42g" },
+      { title: "How to Play Piano – Day 1", youtubeId: "4SXQ_wlbWog" },
+    ],
+  },
+  {
+    title: "Spanish for Beginners",
+    subtitle: "Start speaking from the first lesson.",
+    description:
+      "Pronunciation, core vocabulary, verbs and everyday conversation. A complete A1 path for travel, work or simply enjoying the language.",
+    level: "Beginner",
+    category: "languages",
+    instructor: "freeCodeCamp · Fluent with Isabella",
+    tags: ["Spanish", "Language", "Speaking"],
+    lessons: [
+      { title: "Complete Spanish Language Beginners Course", youtubeId: "bp9OZoQu3A0" },
+      { title: "Learn Spanish in 4 Hours", youtubeId: "r_u6Wp0Y6yk" },
+    ],
+  },
+  {
+    title: "French for Beginners",
+    subtitle: "Bonjour is only the beginning.",
+    description:
+      "Sounds, greetings, grammar and practical phrases. Build a solid French foundation with clear explanations and real conversation.",
+    level: "Beginner",
+    category: "languages",
+    instructor: "Learn French With Alexa · Easy French Classes",
+    tags: ["French", "Language", "Grammar"],
+    lessons: [
+      { title: "Learn French in 1 Hour – Beginner Course", youtubeId: "RxCR3g6aYJ0" },
+      { title: "Full French Course A1", youtubeId: "wSZG0OOiPcE" },
+    ],
+  },
+  {
+    title: "Fitness Fundamentals",
+    subtitle: "Train safely and consistently.",
+    description:
+      "Strength, cardio, recovery and programme design. Learn the principles that make a workout effective before chasing advanced routines.",
+    level: "Beginner",
+    category: "health",
+    instructor: "Jeff Nippard · growingannanas",
+    tags: ["Fitness", "Strength", "Workout"],
+    lessons: [
+      { title: "Training Basics & Theory", youtubeId: "TN9i9Ni0Xr4" },
+      { title: "25 Minute Full Body HIIT for Beginners", youtubeId: "cbKkB3POqaY" },
+    ],
+  },
+  {
+    title: "Nutrition Basics",
+    subtitle: "Eat well without following a fad.",
+    description:
+      "Macronutrients, energy balance and sustainable habits. A science-first introduction to nutrition that avoids miracle claims.",
+    level: "Beginner",
+    category: "health",
+    instructor: "Great Learning · Dabby",
+    tags: ["Nutrition", "Diet", "Health"],
+    lessons: [
+      { title: "Nutrition Full Course", youtubeId: "cn9Uny5vEt0" },
+      { title: "All of Nutrition Science in 13 Minutes", youtubeId: "QVgeB5iWcBc" },
+    ],
+  },
+  {
+    title: "Yoga for Beginners",
+    subtitle: "Move, breathe and build a daily practice.",
+    description:
+      "Gentle flows, alignment and breathing. Two beginner-friendly sessions you can follow along with at home.",
+    level: "Beginner",
+    category: "health",
+    instructor: "Fit Tuber · The Yoga Institute",
+    tags: ["Yoga", "Flexibility", "Wellbeing"],
+    lessons: [
+      { title: "30 Min Daily Yoga Routine for Beginners", youtubeId: "dAqQqmaI9vY" },
+      { title: "Yoga for Complete Beginners", youtubeId: "tB_My3qzc5M" },
+    ],
+  },
+  {
+    title: "Cooking Basics",
+    subtitle: "Cook real food without a recipe every night.",
+    description:
+      "Knife skills, heat, seasoning and timing. Learn the techniques that let you improvise instead of following instructions blindly.",
+    level: "Beginner",
+    category: "lifestyle",
+    instructor: "Nick DiGiovanni · Joshua Weissman",
+    tags: ["Cooking", "Kitchen", "Technique"],
+    lessons: [
+      { title: "Learn to Cook in Less Than 1 Hour", youtubeId: "zhI7bQyTmHw" },
+      { title: "Learn How to Cook in Under 25 Minutes", youtubeId: "P6W8kwmwcno" },
+    ],
+  },
+  {
+    title: "Baking Basics",
+    subtitle: "Measure, mix and bake with confidence.",
+    description:
+      "Cake structure, ingredients and decorating fundamentals. Start with reliable recipes and learn why baking rewards precision.",
+    level: "Beginner",
+    category: "lifestyle",
+    instructor: "Tundes Cakes · Bon Appétit",
+    tags: ["Baking", "Cake", "Desserts"],
+    lessons: [
+      { title: "Baking Course – From Beginner to Pro", youtubeId: "MVWAlaQH8GI" },
+      { title: "Claire Teaches You Cake Baking", youtubeId: "8-5yLt1gqIo" },
+    ],
+  },
+  {
+    title: "Productivity & Focus",
+    subtitle: "Do deep work in a distracted world.",
+    description:
+      "Attention, systems and energy management. Build a personal productivity setup that survives real life instead of collapsing after a week.",
+    level: "Beginner",
+    category: "career",
+    instructor: "Lucas Duquette · Matthew Larsen",
+    tags: ["Productivity", "Focus", "Systems"],
+    lessons: [
+      { title: "How to Be Productive – Full Course", youtubeId: "bEIA3c32ZnU" },
+      { title: "The Exact System to Develop Top 0.1% Focus", youtubeId: "l7RmB3LQd4w" },
+    ],
+  },
+  {
+    title: "Resume & Interview Skills",
+    subtitle: "Get the interview, then get the offer.",
+    description:
+      "Resume structure, ATS keywords and answer frameworks. Learn how to tell your story clearly and handle the questions that decide the outcome.",
+    level: "Beginner",
+    category: "career",
+    instructor: "Greg Langstaff · CareerVidz",
+    tags: ["Resume", "Interview", "Career"],
+    lessons: [
+      { title: "Free Resume Writing Course", youtubeId: "z9oEbG1GhqM" },
+      { title: "Interview Questions and Answers – Pass Any Interview", youtubeId: "KCm6JVtoRdo" },
+    ],
   },
 ];
 

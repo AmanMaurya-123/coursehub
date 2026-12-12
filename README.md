@@ -15,6 +15,8 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Pris
 **Public site**
 
 - Home page with featured courses, categories, stats and a “how it works” section
+- 102 curated courses spanning development, business, marketing, finance, communication,
+  creative work, languages, health and everyday skills
 - Course library with keyword search, category / level filters and sorting
 - Course pages with an embedded YouTube player, lesson playlist, next/previous controls
 - Free learner accounts: sign in / register pages, session across visits
@@ -47,7 +49,7 @@ Built with **Next.js 15 (App Router)**, **TypeScript**, **Tailwind CSS**, **Pris
 # 1. install dependencies
 npm install
 
-# 2. create the SQLite database and seed 67 courses / 119 lessons
+# 2. create the SQLite database and seed 102 courses / 189 lessons
 npm run setup
 
 # 3. start the dev server
@@ -96,7 +98,7 @@ the stored password — use the Settings page for that.
 ```
 prisma/
   schema.prisma          Database models: AdminUser, User, Category, Course, Lesson, LessonProgress
-  seed.ts                Demo categories + 67 courses with real YouTube lessons
+  seed.ts                Demo categories + 102 courses with real YouTube lessons
 src/
   app/
     (site)/              Public website (header + footer layout)
